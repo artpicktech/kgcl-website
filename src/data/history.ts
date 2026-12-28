@@ -53,7 +53,7 @@ export const COMPANY_HISTORY: HistoryYearGroup[] = [
     entries: [
       {
         month: "01",
-        title: "(주)경인통운 법인전환",
+        title: "(주)경기통운 법인전환",
         details: [
           "[차량보유현황]",
           "1톤: 45대, 1.4톤: 15대, 2.5톤: 35대,",
