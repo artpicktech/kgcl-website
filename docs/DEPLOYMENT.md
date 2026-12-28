@@ -111,7 +111,7 @@ cd ~/apps/kgcl-web
 
 ### 특정 브랜치 배포
 ```bash
-DEPLOY_BRANCH=main ./scripts/deploy.sh
+DEPLOY_BRANCH=develop ./scripts/deploy.sh
 ```
 
 ### 이전 버전으로 즉시 롤백

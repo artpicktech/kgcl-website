@@ -4,7 +4,7 @@ set -euo pipefail
 # KGCL 미니PC(Ubuntu Server) Docker Compose 배포 스크립트
 # 실행 위치: kgcl-web 저장소 루트
 
-BRANCH="${DEPLOY_BRANCH:-develop}"
+BRANCH="${DEPLOY_BRANCH:-main}"
 HOST_PORT="${HOST_PORT:-3001}"
 HEALTH_URL="http://127.0.0.1:${HOST_PORT}/"
 
