@@ -2054,23 +2054,20 @@ button {
   font-weight: 600;
 }
 
-.rd-home-safety-img {
-  width: 100%;
-  height: clamp(240px, 40vw, 500px);
-  object-fit: cover;
-  object-position: 50% 20%;
-  border-radius: 6px;
+/* 세로 사진을 자르지 않고 전체를 보여줌 */
+.rd-home-service.rd-home-safety img {
+  order: 1;
+  height: auto;
 }
 
-.rd-home-safety-list,
+.rd-home-safety h2 + p {
+  margin-top: 12px;
+}
+
 .rd-home-org-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 28px 32px;
-}
-
-.rd-home-safety-list {
-  margin-top: 32px;
 }
 
 .rd-home-org {
@@ -2114,7 +2111,10 @@ button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .rd-home-safety-list,
+  .rd-home-service.rd-home-safety img {
+    order: 0;
+  }
+
   .rd-home-org-grid {
     grid-template-columns: 1fr;
   }

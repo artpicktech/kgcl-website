@@ -49,28 +49,27 @@ export default function HomeSections() {
       </section>
 
       <section className="rd-home-section" aria-labelledby="home-safety">
-        <div className="kgcl-container">
-          <div className="rd-home-head">
-            <h2 id="home-safety">보관·안전관리</h2>
-            <p>위험물은 울타리로 구분한 옥외저장소에 보관하고, 물질 정보와 취급 수칙을 현장에 게시합니다.</p>
-          </div>
+        <div className="kgcl-container rd-home-service rd-home-safety">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            className="rd-home-safety-img"
             src="/img/home_storage.jpg"
             alt="경기화학물류 로고와 위험물 표지를 부착한 저장 용기를 쌓아 둔 보관 시설"
-            width={1920}
-            height={1280}
+            width={1200}
+            height={1600}
             loading="lazy"
           />
-          <ul className="rd-home-safety-list">
-            {HOME_SAFETY.map((item) => (
-              <li key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{item.desc}</p>
-              </li>
-            ))}
-          </ul>
+          <div>
+            <h2 id="home-safety">보관·안전관리</h2>
+            <p>위험물은 울타리로 구분한 옥외저장소에 보관하고, 물질 정보와 취급 수칙을 현장에 게시합니다.</p>
+            <ul className="rd-home-service-list">
+              {HOME_SAFETY.map((item) => (
+                <li key={item.title}>
+                  <h3>{item.title}</h3>
+                  <p>{item.desc}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </section>
 
