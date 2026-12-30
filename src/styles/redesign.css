@@ -2054,7 +2054,11 @@ button {
   font-weight: 600;
 }
 
-/* 세로 사진을 자르지 않고 전체를 보여줌 */
+/* 세로 사진을 자르지 않고 크게 보여주려고 사진 칸을 더 넓게 둠 */
+.rd-home-service.rd-home-safety {
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+}
+
 .rd-home-service.rd-home-safety img {
   order: 1;
   height: auto;
@@ -2109,6 +2113,10 @@ button {
 
   .rd-home-un-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rd-home-service.rd-home-safety {
+    grid-template-columns: 1fr;
   }
 
   .rd-home-service.rd-home-safety img {
