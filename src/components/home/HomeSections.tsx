@@ -55,7 +55,7 @@ export default function HomeSections() {
             src="/img/home_storage.jpg"
             alt="경기화학물류 로고와 위험물 표지를 부착한 저장 용기를 쌓아 둔 보관 시설"
             width={1200}
-            height={1600}
+            height={1187}
             loading="lazy"
           />
           <div>
