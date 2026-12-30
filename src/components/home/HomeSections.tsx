@@ -10,8 +10,8 @@ export default function HomeSections() {
           <img
             src="/img/home_tanklorry.jpg"
             alt="위험물 표지를 부착한 경기화학물류 탱크로리 후면"
-            width={720}
-            height={540}
+            width={1440}
+            height={1080}
             loading="lazy"
           />
           <div>
@@ -58,9 +58,9 @@ export default function HomeSections() {
           <img
             className="rd-home-safety-img"
             src="/img/home_storage.jpg"
-            alt="화기엄금 표지와 안전수칙이 게시된 위험물 옥외저장소"
-            width={890}
-            height={560}
+            alt="경기화학물류 로고와 위험물 표지를 부착한 저장 용기를 쌓아 둔 보관 시설"
+            width={1920}
+            height={1280}
             loading="lazy"
           />
           <ul className="rd-home-safety-list">
